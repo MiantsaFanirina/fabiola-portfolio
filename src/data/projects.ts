@@ -33,6 +33,39 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "pleinmalin",
+    slug: "pleinmalin",
+    title: "PleinMalin",
+    description: {
+      en: "A web app to compare fuel prices across France with an interactive map (region → department → city) and geolocation. Built as a team project and deployed online.",
+      fr: "Une application web pour consulter et comparer les prix des carburants en France avec une carte interactive (région → département → ville) et géolocalisation. Projet d'équipe, déployé en ligne.",
+    },
+    category: { en: "Web — Full-Stack", fr: "Web — Full-Stack" },
+    categoryKey: "web",
+    year: "2025–2026",
+    technologies: ["PHP", "JavaScript", "CSS", "API", "SVG"],
+    githubUrl: "https://github.com/lilsis01234/projet_web",
+    liveUrl: "https://raharimanana.alwaysdata.net",
+    previewMode: "github",
+    tier: "featured",
+    featured: true,
+    role: { en: "Web developer (team of 2)", fr: "Développeuse web (binôme)" },
+    highlights: {
+      en: [
+        "Interactive map to browse regions, departments and cities",
+        "Fuel price lookup and station details with data integration",
+        "Geolocation and search flow for nearby stations",
+        "Team project versioned with Git and deployed on AlwaysData",
+      ],
+      fr: [
+        "Carte interactive pour parcourir régions, départements et villes",
+        "Consultation des prix et détails des stations avec intégration de données",
+        "Géolocalisation et recherche de stations à proximité",
+        "Projet en binôme versionné avec Git et déployé sur AlwaysData",
+      ],
+    },
+  },
+  {
     id: "moba",
     slug: "moba-java",
     title: "M-O-B-A",
@@ -103,6 +136,38 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "healoo",
+    slug: "healoo-cabinet-medical",
+    title: "Healoo — Cabinet médical",
+    description: {
+      en: "A team project to manage a multidisciplinary medical practice: appointments, consultations and patient check-in, backed by a shared PostgreSQL database.",
+      fr: "Projet d'équipe de gestion d'un cabinet médical pluridisciplinaire : rendez-vous, consultations et accueil des patients, avec une base PostgreSQL partagée.",
+    },
+    category: { en: "Web — Health / DB", fr: "Web — Santé / BD" },
+    categoryKey: "fullstack",
+    year: "2026",
+    technologies: ["PHP", "PostgreSQL", "Java", "Python", "SQL"],
+    githubUrl: "https://github.com/m-sy21/L3I_SAE_C2_Cabinet-Medical",
+    liveUrl: "https://healoo.alwaysdata.net",
+    previewMode: "github",
+    tier: "selected",
+    role: { en: "Team member (SAE DB & Network)", fr: "Membre d'équipe (SAÉ BD & Réseau)" },
+    highlights: {
+      en: [
+        "Shared PostgreSQL data model for patients, practitioners and appointments",
+        "Web interface for booking and managing consultations",
+        "Multi-component project: PHP web app, Java server, Python client",
+        "Team delivery with role-based access",
+      ],
+      fr: [
+        "Modèle de données PostgreSQL partagé (patients, praticiens, rendez-vous)",
+        "Interface web de prise et gestion des rendez-vous/consultations",
+        "Projet multi-composants : web PHP, serveur Java, client Python",
+        "Travail d'équipe avec gestion des rôles",
+      ],
+    },
+  },
+  {
     id: "dokotera",
     slug: "dokotera-oh",
     title: "Dokotera-oh",
@@ -116,8 +181,7 @@ export const projects: Project[] = [
     technologies: ["JavaScript", "Node.js", "React", "API REST"],
     githubUrl: "https://github.com/lilsis01234/Dokotera-oh",
     previewMode: "github",
-    tier: "featured",
-    featured: true,
+    tier: "selected",
     role: {
       en: "Full-stack developer (academic project)",
       fr: "Développeuse full-stack (projet académique)",
@@ -151,42 +215,10 @@ export const projects: Project[] = [
     technologies: ["HTML", "CSS"],
     githubUrl: "https://github.com/lilsis01234/TD4-RAHARIMANANA-BOUKIRAT-ZEGHBIB",
     previewMode: "github",
-    tier: "selected",
+    tier: "archive",
     role: {
       en: "Front-end contributor (team project)",
       fr: "Contributrice front-end (projet d'équipe)",
-    },
-    highlights: {
-      en: [
-        "Multi-page website with clear information structure",
-        "Visual presentation of game systems and characters",
-        "Team collaboration and shared delivery",
-      ],
-      fr: [
-        "Site multi-pages avec une structure d'information claire",
-        "Présentation visuelle des systèmes et personnages du jeu",
-        "Collaboration en équipe et livraison partagée",
-      ],
-    },
-  },
-  {
-    id: "api-react",
-    slug: "api-react",
-    title: "API / React App",
-    description: {
-      en: "A small React application used to practice consuming APIs and building component-based interfaces.",
-      fr: "Une petite application React réalisée pour pratiquer la consommation d'API et la création d'interfaces à base de composants.",
-    },
-    category: { en: "Web — Practice", fr: "Web — Pratique" },
-    categoryKey: "web",
-    year: "2024",
-    technologies: ["JavaScript", "React", "CSS"],
-    githubUrl: "https://github.com/lilsis01234/API",
-    previewMode: "github",
-    tier: "archive",
-    role: {
-      en: "Developer",
-      fr: "Développeuse",
     },
   },
   {
