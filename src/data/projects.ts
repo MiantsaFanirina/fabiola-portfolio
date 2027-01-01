@@ -21,26 +21,26 @@ export interface Project {
   categoryKey: CategoryKey;
   year: string;
   technologies: string[];
-  githubUrl?: string;
-  liveUrl?: string;
+  githubUrl - : string;
+  liveUrl - : string;
   previewMode: PreviewMode;
   tier: ProjectTier;
-  featured?: boolean;
-  role?: Localized;
-  highlights?: { en: string[]; fr: string[] };
-  images?: string[];
+  featured - : boolean;
+  role - : Localized;
+  highlights - : { en: string[]; fr: string[] };
+  images - : string[];
 }
 
 export const projects: Project[] = [
   {
     id: "healoo",
     slug: "healoo-cabinet-medical",
-    title: "Healoo — Cabinet médical",
+    title: "Healoo - Cabinet médical",
     description: {
       en: "A team project to manage a multidisciplinary medical practice: appointments, consultations and patient check-in, backed by a shared PostgreSQL database.",
       fr: "Projet d'équipe de gestion d'un cabinet médical pluridisciplinaire : rendez-vous, consultations et accueil des patients, avec une base PostgreSQL partagée.",
     },
-    category: { en: "Web — Health / DB", fr: "Web — Santé / BD" },
+    category: { en: "Web - Health / DB", fr: "Web - Santé / BD" },
     categoryKey: "fullstack",
     year: "2026",
     technologies: ["PHP", "PostgreSQL", "Java", "Python", "SQL"],
@@ -66,39 +66,6 @@ export const projects: Project[] = [
     },
   },
   {
-    id: "pleinmalin",
-    slug: "pleinmalin",
-    title: "PleinMalin",
-    description: {
-      en: "A web app to compare fuel prices across France with an interactive map (region → department → city) and geolocation. Built as a team project.",
-      fr: "Une application web pour consulter et comparer les prix des carburants en France avec une carte interactive (région → département → ville) et géolocalisation. Projet réalisé en équipe.",
-    },
-    category: { en: "Web — Full-Stack", fr: "Web — Full-Stack" },
-    categoryKey: "web",
-    year: "2025–2026",
-    technologies: ["PHP", "JavaScript", "CSS", "API", "SVG"],
-    githubUrl: "https://github.com/lilsis01234/projet_web",
-    previewMode: "image",
-    tier: "featured",
-    featured: true,
-    role: { en: "Web developer (team of 2)", fr: "Développeuse web (binôme)" },
-    images: ["https://opengraph.githubassets.com/1/lilsis01234/projet_web"],
-    highlights: {
-      en: [
-        "Interactive map to browse regions, departments and cities",
-        "Fuel price lookup and station details with data integration",
-        "Geolocation and search flow for nearby stations",
-        "Team project versioned with Git",
-      ],
-      fr: [
-        "Carte interactive pour parcourir régions, départements et villes",
-        "Consultation des prix et détails des stations avec intégration de données",
-        "Géolocalisation et recherche de stations à proximité",
-        "Projet en binôme versionné avec Git",
-      ],
-    },
-  },
-  {
     id: "pedomon",
     slug: "pedomon",
     title: "Pedomon",
@@ -106,7 +73,7 @@ export const projects: Project[] = [
       en: "An Android application that connects physical activity with a virtual companion. The app tracks steps and uses game-like progression to encourage healthy habits.",
       fr: "Une application Android qui relie l'activité physique à un compagnon virtuel. L'application suit les pas et utilise une progression ludique pour encourager de bonnes habitudes.",
     },
-    category: { en: "Mobile — Android", fr: "Mobile — Android" },
+    category: { en: "Mobile - Android", fr: "Mobile - Android" },
     categoryKey: "mobile",
     year: "2026",
     technologies: ["Java", "Android", "Gradle", "SQLite/Room"],
@@ -148,7 +115,7 @@ export const projects: Project[] = [
       en: "A 2D multiplayer strategy game built in Java as a team software engineering project. The project combines game logic, object-oriented design, and collaborative development practices.",
       fr: "Un jeu de stratégie multijoueur en 2D développé en Java dans le cadre d'un projet de génie logiciel en équipe. Le projet combine logique de jeu, conception orientée objet et pratiques de développement collaboratif.",
     },
-    category: { en: "Software — Game", fr: "Logiciel — Jeu" },
+    category: { en: "Software - Game", fr: "Logiciel - Jeu" },
     categoryKey: "experimental",
     year: "2026",
     technologies: ["Java", "POO", "Git", "Travail d'équipe"],
@@ -160,7 +127,22 @@ export const projects: Project[] = [
       en: "Developer (team project)",
       fr: "Développeuse (projet d'équipe)",
     },
-    images: ["https://opengraph.githubassets.com/1/lilsis01234/M-O-B-A"],
+    images: [
+      "/screenshots/moba/01-main-menu.png",
+      "/screenshots/moba/02-hero-selection-force.png",
+      "/screenshots/moba/02-hero-selection-agilite.png",
+      "/screenshots/moba/02-hero-selection-intelligence.png",
+      "/screenshots/moba/03-loading.png",
+      "/screenshots/moba/04-gameplay.png",
+      "/screenshots/moba/05-shop.png",
+      "/screenshots/moba/06-pause.png",
+      "/screenshots/moba/07-aftergame-scoreboard.png",
+      "/screenshots/moba/07-aftergame-performance.png",
+      "/screenshots/moba/07-aftergame-items.png",
+      "/screenshots/moba/07-aftergame-economie.png",
+      "/screenshots/moba/07-aftergame-mvp.png",
+      "/screenshots/moba/08-gameover.png",
+    ],
     highlights: {
       en: [
         "Object-oriented architecture for game entities and mechanics",
@@ -175,78 +157,6 @@ export const projects: Project[] = [
         "Projet académique classé parmi les meilleurs projets de l'année (voir CV)",
       ],
     },
-  },
-  {
-    id: "dokotera",
-    slug: "dokotera-oh",
-    title: "Dokotera-oh",
-    description: {
-      en: "A web application designed to help connect doctors and patients, with features around accounts, appointments and communication.",
-      fr: "Une application web conçue pour faciliter la mise en relation entre médecins et patients, avec des fonctionnalités de comptes, de rendez-vous et d'échanges.",
-    },
-    category: { en: "Web — Health", fr: "Web — Santé" },
-    categoryKey: "fullstack",
-    year: "2024",
-    technologies: ["JavaScript", "Node.js", "React", "API REST"],
-    githubUrl: "https://github.com/lilsis01234/Dokotera-oh",
-    previewMode: "image",
-    tier: "featured",
-    featured: true,
-    role: {
-      en: "Full-stack developer (academic project)",
-      fr: "Développeuse full-stack (projet académique)",
-    },
-    images: ["https://opengraph.githubassets.com/1/lilsis01234/Dokotera-oh"],
-    highlights: {
-      en: [
-        "Patient and doctor account flows",
-        "Appointment management features",
-        "Backend API with structured models and routes",
-        "Built as a practical response to a real coordination need",
-      ],
-      fr: [
-        "Parcours de comptes pour patients et médecins",
-        "Fonctionnalités de gestion des rendez-vous",
-        "API backend avec modèles et routes structurés",
-        "Conçu comme une réponse concrète à un besoin de coordination",
-      ],
-    },
-  },
-  {
-    id: "moba-web",
-    slug: "moba-web-presentation",
-    title: "MOBA — Site de présentation",
-    description: {
-      en: "A static website presenting a MOBA game concept: heroes, map, monsters and game systems, built as a team web project.",
-      fr: "Un site web statique présentant un concept de jeu MOBA : héros, carte, monstres et systèmes de jeu, réalisé en équipe.",
-    },
-    category: { en: "Web — Static", fr: "Web — Statique" },
-    categoryKey: "web",
-    year: "2026",
-    technologies: ["HTML", "CSS"],
-    githubUrl: "https://github.com/lilsis01234/TD4-RAHARIMANANA-BOUKIRAT-ZEGHBIB",
-    previewMode: "github",
-    tier: "archive",
-    role: {
-      en: "Front-end contributor (team project)",
-      fr: "Contributrice front-end (projet d'équipe)",
-    },
-  },
-  {
-    id: "moba-backup",
-    slug: "moba-backup",
-    title: "MOBA Backup",
-    description: {
-      en: "A backup repository for the MOBA Java project, keeping track of the game's engine and resources.",
-      fr: "Un dépôt de sauvegarde du projet MOBA en Java, conservant le moteur du jeu et ses ressources.",
-    },
-    category: { en: "Software — Archive", fr: "Logiciel — Archive" },
-    categoryKey: "opensource",
-    year: "2026",
-    technologies: ["Java"],
-    githubUrl: "https://github.com/lilsis01234/moba_backup",
-    previewMode: "github",
-    tier: "archive",
   },
 ];
 
