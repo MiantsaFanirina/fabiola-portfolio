@@ -33,38 +33,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "pleinmalin",
-    slug: "pleinmalin",
-    title: "PleinMalin",
-    description: {
-      en: "A web app to compare fuel prices across France with an interactive map (region → department → city) and geolocation. Built as a team project.",
-      fr: "Une application web pour consulter et comparer les prix des carburants en France avec une carte interactive (région → département → ville) et géolocalisation. Projet réalisé en équipe.",
-    },
-    category: { en: "Web — Full-Stack", fr: "Web — Full-Stack" },
-    categoryKey: "web",
-    year: "2025–2026",
-    technologies: ["PHP", "JavaScript", "CSS", "API", "SVG"],
-    githubUrl: "https://github.com/lilsis01234/projet_web",
-    previewMode: "github",
-    tier: "featured",
-    featured: true,
-    role: { en: "Web developer (team of 2)", fr: "Développeuse web (binôme)" },
-    highlights: {
-      en: [
-        "Interactive map to browse regions, departments and cities",
-        "Fuel price lookup and station details with data integration",
-        "Geolocation and search flow for nearby stations",
-        "Team project versioned with Git",
-      ],
-      fr: [
-        "Carte interactive pour parcourir régions, départements et villes",
-        "Consultation des prix et détails des stations avec intégration de données",
-        "Géolocalisation et recherche de stations à proximité",
-        "Projet en binôme versionné avec Git",
-      ],
-    },
-  },
-  {
     id: "healoo",
     slug: "healoo-cabinet-medical",
     title: "Healoo — Cabinet médical",
@@ -94,6 +62,39 @@ export const projects: Project[] = [
         "Interface web de prise et gestion des rendez-vous/consultations",
         "Projet multi-composants : web PHP, serveur Java, client Python",
         "Travail d'équipe avec gestion des rôles",
+      ],
+    },
+  },
+  {
+    id: "pleinmalin",
+    slug: "pleinmalin",
+    title: "PleinMalin",
+    description: {
+      en: "A web app to compare fuel prices across France with an interactive map (region → department → city) and geolocation. Built as a team project.",
+      fr: "Une application web pour consulter et comparer les prix des carburants en France avec une carte interactive (région → département → ville) et géolocalisation. Projet réalisé en équipe.",
+    },
+    category: { en: "Web — Full-Stack", fr: "Web — Full-Stack" },
+    categoryKey: "web",
+    year: "2025–2026",
+    technologies: ["PHP", "JavaScript", "CSS", "API", "SVG"],
+    githubUrl: "https://github.com/lilsis01234/projet_web",
+    previewMode: "image",
+    tier: "featured",
+    featured: true,
+    role: { en: "Web developer (team of 2)", fr: "Développeuse web (binôme)" },
+    images: ["https://opengraph.githubassets.com/1/lilsis01234/projet_web"],
+    highlights: {
+      en: [
+        "Interactive map to browse regions, departments and cities",
+        "Fuel price lookup and station details with data integration",
+        "Geolocation and search flow for nearby stations",
+        "Team project versioned with Git",
+      ],
+      fr: [
+        "Carte interactive pour parcourir régions, départements et villes",
+        "Consultation des prix et détails des stations avec intégration de données",
+        "Géolocalisation et recherche de stations à proximité",
+        "Projet en binôme versionné avec Git",
       ],
     },
   },
@@ -152,13 +153,14 @@ export const projects: Project[] = [
     year: "2026",
     technologies: ["Java", "POO", "Git", "Travail d'équipe"],
     githubUrl: "https://github.com/lilsis01234/M-O-B-A",
-    previewMode: "github",
+    previewMode: "image",
     tier: "featured",
     featured: true,
     role: {
       en: "Developer (team project)",
       fr: "Développeuse (projet d'équipe)",
     },
+    images: ["https://opengraph.githubassets.com/1/lilsis01234/M-O-B-A"],
     highlights: {
       en: [
         "Object-oriented architecture for game entities and mechanics",
@@ -187,13 +189,14 @@ export const projects: Project[] = [
     year: "2024",
     technologies: ["JavaScript", "Node.js", "React", "API REST"],
     githubUrl: "https://github.com/lilsis01234/Dokotera-oh",
-    previewMode: "github",
+    previewMode: "image",
     tier: "featured",
     featured: true,
     role: {
       en: "Full-stack developer (academic project)",
       fr: "Développeuse full-stack (projet académique)",
     },
+    images: ["https://opengraph.githubassets.com/1/lilsis01234/Dokotera-oh"],
     highlights: {
       en: [
         "Patient and doctor account flows",
