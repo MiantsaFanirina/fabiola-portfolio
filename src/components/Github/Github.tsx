@@ -1,4 +1,4 @@
-import "./Github.css";
+﻿import "./Github.css";
 import { useEffect, useState } from "react";
 import { useLanguage } from "../../context/LanguageContext";
 import { projects } from "../../data/projects";
@@ -16,7 +16,7 @@ interface GhRepo {
   updated_at: string;
 }
 
-const CACHE_KEY = "gh-repos-cache-v1";
+const CACHE_KEY = "gh-repos-cache-v2";
 
 function showcasedSlugs() {
   return new Set(

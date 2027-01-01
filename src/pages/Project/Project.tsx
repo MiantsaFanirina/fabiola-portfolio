@@ -1,8 +1,9 @@
-import { useEffect } from "react";
+﻿import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useLanguage } from "../../context/LanguageContext";
 import { getAdjacent, getProject, projects } from "../../data/projects";
+import { profile } from "../../data/profile";
 import { ProjectPreview } from "../../components/ProjectPreview/ProjectPreview";
 import { Reveal } from "../../components/Reveal/Reveal";
 import "../../pages/Project/Project.css";
@@ -17,12 +18,12 @@ export function Project() {
 
   useEffect(() => {
     if (project) {
-      document.title = `${project.title} - Miantsa Fanirina`;
+      document.title = `${project.title} - ${profile.name}`;
       const meta = document.querySelector('meta[name="description"]');
-      if (meta) meta.setAttribute("content", project.description.en);
+      if (meta) meta.setAttribute("content", project.description[lang]);
     }
     window.scrollTo({ top: 0 });
-  }, [project]);
+  }, [project, lang]);
 
   if (!project) {
     return (
@@ -81,15 +82,15 @@ export function Project() {
         <Reveal>
           <dl className="project__meta">
             <div>
-              <dt className="t-label">Year</dt>
+              <dt className="t-label">{lang === "fr" ? "Année" : "Year"}</dt>
               <dd className="t-mono">{project.year}</dd>
             </div>
             <div>
-              <dt className="t-label">Role</dt>
+              <dt className="t-label">{lang === "fr" ? "Rôle" : "Role"}</dt>
               <dd className="t-mono">{project.role?.[lang] ?? "-"}</dd>
             </div>
             <div>
-              <dt className="t-label">Category</dt>
+              <dt className="t-label">{lang === "fr" ? "Catégorie" : "Category"}</dt>
               <dd className="t-mono">{project.category[lang]}</dd>
             </div>
             <div>
@@ -192,7 +193,7 @@ export function Project() {
             to={`/work/${next.slug}`}
             className="project__nav-link project__nav-link--next"
           >
-            <span className="t-mono">{t.footer.top}</span>
+            <span className="t-mono">{lang === "fr" ? "Suivant" : "Next"} →</span>
             <span className="project__nav-title">{next.title}</span>
           </Link>
         )}

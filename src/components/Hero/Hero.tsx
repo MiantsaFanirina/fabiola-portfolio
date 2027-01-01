@@ -1,4 +1,4 @@
-import "./Hero.css";
+﻿import "./Hero.css";
 import { motion } from "framer-motion";
 import { useLanguage } from "../../context/LanguageContext";
 import { heroStatement, profile } from "../../data/profile";
@@ -17,7 +17,7 @@ export function Hero() {
           {marquee.map((m, i) => (
             <span key={i} className="hero__marquee-item">
               {m}
-              <i>✳</i>
+              <i>✦</i>
             </span>
           ))}
         </div>
@@ -70,9 +70,9 @@ export function Hero() {
             animate="show"
           >
             <motion.span variants={lineReveal}>{t.hero.intro}</motion.span>
-            <motion.span variants={lineReveal}>EST. 2024</motion.span>
+            <motion.span variants={lineReveal}>EST. 2023</motion.span>
             <motion.span variants={lineReveal}>
-              {String(projects.length).padStart(2, "0")} PROJECTS
+              {String(projects.length).padStart(2, "0")} PROJETS
             </motion.span>
           </motion.div>
         </div>

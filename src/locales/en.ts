@@ -1,8 +1,8 @@
-export const en = {
+﻿export const en = {
   meta: {
-    title: "Miantsa Fanirina - Full-Stack Web & Mobile Developer",
+    title: "Fabiola Raharimanana — Junior Software Developer",
     description:
-      "Portfolio of Miantsa Fanirina, a full-stack web and mobile developer. Selected work across fintech, trading tooling, mobile and editorial web.",
+      "Portfolio of Fabiola Raharimanana, junior software developer based in Paris. Web, Java, mobile and team projects — looking for a software development internship in France.",
   },
   nav: {
     work: "Work",
@@ -15,21 +15,21 @@ export const en = {
     index: "Index",
   },
   hero: {
-    identity: "Miantsa Fanirina",
-    role: "Full-Stack Developer",
-    intro: "Web & Mobile",
+    identity: "Fabiola Raharimanana",
+    role: "Junior Software Developer",
+    intro: "Web / Software / Mobile",
     scroll: "Scroll",
-    available: "Available for work",
-    based: "Building for the web & mobile",
+    available: "Available for an internship",
+    based: "Based in Paris, France",
   },
   statement: {
     label: "Statement",
-    body: "I build digital experiences from interface to infrastructure: web, mobile, and the systems between.",
+    body: "I build useful web and software solutions with curiosity, rigor, and a real drive to learn inside a team.",
   },
   work: {
     label: "Selected Work",
     title: "Selected Work",
-    meta: "Projects / 2024–2026",
+    meta: "Projects / 2023–2026",
     featured: "Featured",
     all: "All",
     viewProject: "View project",
@@ -47,13 +47,13 @@ export const en = {
     web: "Web",
     mobile: "Mobile",
     fullstack: "Full-Stack",
-    experimental: "Experimental",
+    experimental: "Software",
     opensource: "Open Source",
   },
   archive: {
     label: "Archive",
     title: "Project Archive",
-    meta: "Every repository",
+    meta: "More repositories",
     hint: "Hover a row to preview",
   },
   capabilities: {
@@ -73,21 +73,21 @@ export const en = {
   },
   github: {
     label: "Open Source",
-    title: "Code & Open Source",
+    title: "Code & Projects",
     meta: "From GitHub",
     view: "View GitHub",
-    subtitle: "Public repositories · updated live from GitHub",
+    subtitle: "Public repositories — updated live from GitHub",
   },
   contact: {
     label: "Contact",
-    title: "Have a project in mind?",
-    title2: "Let's build something worth experiencing.",
+    title: "Looking for a motivated intern?",
+    title2: "Let's build something useful together.",
     email: "Email",
     phone: "Phone",
     github: "GitHub",
     linkedin: "LinkedIn",
     location: "Based in",
-    note: "Available for freelance and collaborative work.",
+    note: "Looking for a software development internship in France.",
     cta: "Start a conversation",
   },
   footer: {

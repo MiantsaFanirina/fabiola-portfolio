@@ -1,4 +1,4 @@
-import "./Navigation.css";
+﻿import "./Navigation.css";
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
@@ -83,9 +83,9 @@ export function Navigation() {
             }
           }}
         >
-          <span className="nav__brand-name">Miantsa Fanirina</span>
+          <span className="nav__brand-name">{profile.name}</span>
           <span className="nav__brand-mark" aria-hidden="true">
-            MF
+            FR
           </span>
         </Link>
 

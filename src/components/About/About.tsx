@@ -1,7 +1,8 @@
-import "./About.css";
+﻿import "./About.css";
 import { motion } from "framer-motion";
 import { useLanguage } from "../../context/LanguageContext";
 import { aboutText, profile } from "../../data/profile";
+import { projects } from "../../data/projects";
 import { Reveal } from "../Reveal/Reveal";
 import { useParallax } from "../../animations/parallax";
 
@@ -24,12 +25,12 @@ export function About() {
 
           <motion.div ref={ref} style={style} className="about__side" aria-hidden="false">
             <div className="about__stat">
-              <span className="about__stat-num">04</span>
-              <span className="about__stat-label">{t.capabilities.label}</span>
+              <span className="about__stat-num">{String(profile ? 2 : 0).padStart(2, "0")}</span>
+              <span className="about__stat-label">{t.experience.label}</span>
             </div>
             <div className="about__stat">
-              <span className="about__stat-num">17</span>
-              <span className="about__stat-label">Repositories</span>
+              <span className="about__stat-num">{String(projects.length).padStart(2, "0")}</span>
+              <span className="about__stat-label">Projets</span>
             </div>
             <p className="about__role">{profile.role[lang]}</p>
           </motion.div>

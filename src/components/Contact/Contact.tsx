@@ -1,11 +1,11 @@
-import "./Contact.css";
+﻿import "./Contact.css";
 import { motion } from "framer-motion";
 import { useLanguage } from "../../context/LanguageContext";
 import { profile } from "../../data/profile";
 import { EASE, lineReveal, stagger } from "../../animations/motionVariants";
 
 export function Contact() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   const links = [
     {
@@ -14,6 +14,7 @@ export function Contact() {
       href: `mailto:${profile.email}`,
       cursor: "EMAIL",
       external: false,
+      download: false,
     },
     {
       label: t.contact.phone,
@@ -21,6 +22,7 @@ export function Contact() {
       href: `tel:${profile.phone.replace(/\s+/g, "")}`,
       cursor: "OPEN",
       external: false,
+      download: false,
     },
     {
       label: t.contact.github,
@@ -28,13 +30,23 @@ export function Contact() {
       href: profile.github,
       cursor: "OPEN",
       external: true,
+      download: false,
     },
     {
       label: t.contact.linkedin,
-      value: "linkedin.com/in/miantsa-fanirina-b65a102b5",
+      value: "linkedin.com/in/fabiola-raharimanana",
       href: profile.linkedin,
       cursor: "OPEN",
       external: true,
+      download: false,
+    },
+    {
+      label: "CV",
+      value: lang === "fr" ? "Télécharger le CV (PDF)" : "Download CV (PDF)",
+      href: "/cv-fabiola-raharimanana.pdf",
+      cursor: "OPEN",
+      external: true,
+      download: true,
     },
   ];
 
@@ -72,12 +84,13 @@ export function Contact() {
               href={l.href}
               target={l.external ? "_blank" : undefined}
               rel={l.external ? "noreferrer noopener" : undefined}
+              download={l.download ? "CV-Fabiola-Raharimanana.pdf" : undefined}
               data-cursor={l.cursor}
             >
               <span className="contact__link-label">{l.label}</span>
               <span className="contact__link-value">{l.value}</span>
               <span className="contact__link-arrow" aria-hidden="true">
-                ↗
+                {l.download ? "↓" : "↗"}
               </span>
             </a>
           ))}
@@ -85,7 +98,7 @@ export function Contact() {
 
         <p className="contact__note t-muted">
           {t.contact.note}
-          {profile.basedIn ? ` · ${t.contact.location} ${profile.basedIn}` : ""}
+          {profile.basedIn ? ` • ${t.contact.location} ${profile.basedIn}` : ""}
         </p>
       </div>
     </section>
